@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台中四天三夜跨年旅遊手冊｜12/31–1/3</title>
+  <style>
+    :root {
+      --bg-sky: #eef7ff;
+      --bg-cream: #fffdf8;
+      --blue-dark: #1d4e89;
+      --blue-main: #2b7bbb;
+      --blue-mid: #5ba4e5;
+      --blue-soft: #d9eeff;
+      --blue-pale: #f4faff;
+      --accent-amber: #ffefc2;
+      --accent-amber-border: #e5a93b;
+      --accent-mint: #e3f8f0;
+      --accent-mint-border: #3ea882;
+      --ink: #24364a;
+      --muted: #5a7087;
+      --shadow: 4px 4px 0px #2b7bbb;
+      --shadow-sm: 3px 3px 0px #5ba4e5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background-color: var(--bg-sky);
+      background-image:
+        radial-gradient(#bfe0ff 1.5px, transparent 1.5px),
+        radial-gradient(#d8edff 1.5px, var(--bg-sky) 1.5px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 48px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 16px 14px;
+    }
+
+    .hero-card {
+      background: var(--bg-cream);
+      border: 3px solid var(--blue-dark);
+      border-radius: 26px 22px 28px 20px / 22px 26px 20px 28px;
+      box-shadow: 5px 5px 0px var(--blue-dark);
+      padding: 20px 18px;
+      text-align: center;
+      position: relative;
+      margin-bottom: 18px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      border: 2px dashed var(--blue-main);
+      border-radius: 999px;
+      padding: 3px 14px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero-title {
+      font-size: 1.55rem;
+      color: var(--blue-dark);
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .hero-sub {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 18px;
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+      background: rgba(238, 247, 255, 0.92);
+      backdrop-filter: blur(6px);
+      padding: 8px 6px;
+      border-radius: 20px;
+      border: 2px solid #cbe4fa;
+    }
+
+    .tab-btn {
+      appearance: none;
+      background: var(--bg-cream);
+      color: var(--blue-dark);
+      border: 2.5px solid var(--blue-dark);
+      border-radius: 16px 14px 18px 13px / 14px 17px 13px 16px;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 2px 2px 0px var(--blue-main);
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+
+    .tab-btn:hover {
+      transform: translateY(-1px);
+      background: var(--blue-pale);
+    }
+
+    .tab-btn.active {
+      background: var(--blue-main);
+      color: #ffffff;
+      box-shadow: 2px 2px 0px var(--blue-dark);
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .day-banner {
+      background: var(--blue-soft);
+      border: 2.5px solid var(--blue-dark);
+      border-radius: 22px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .day-banner h2 {
+      font-size: 1.2rem;
+      color: var(--blue-dark);
+      margin-bottom: 4px;
+    }
+
+    .day-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 0.84rem;
+    }
+
+    .meta-pill {
+      background: #ffffff;
+      border: 1.8px solid var(--blue-main);
+      border-radius: 999px;
+      padding: 3px 11px;
+      font-weight: 700;
+      color: var(--blue-dark);
+    }
+
+    .memo-box {
+      background: var(--accent-amber);
+      border: 2.5px dashed var(--accent-amber-border);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+    }
+
+    .memo-box strong {
+      color: #8a5300;
+    }
+
+    .memo-box ul {
+      margin-left: 18px;
+      margin-top: 4px;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .stop-card {
+      background: var(--bg-cream);
+      border: 2.5px solid var(--blue-dark);
+      border-radius: 22px 19px 24px 18px / 19px 23px 18px 22px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .stop-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .time-badge {
+      background: var(--blue-dark);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 3px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
+    }
+
+    .tag-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .mode-tag {
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      border: 1.5px solid var(--blue-main);
+      border-radius: 12px;
+      padding: 2px 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .stay-tag {
+      background: var(--accent-mint);
+      color: #1f6b50;
+      border: 1.5px solid var(--accent-mint-border);
+      border-radius: 12px;
+      padding: 2px 9px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .stop-title {
+      font-size: 1.1rem;
+      font-weight: 900;
+      color: var(--blue-dark);
+      margin-bottom: 6px;
+    }
+
+    .stop-desc {
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .stop-note {
+      margin-top: 8px;
+      background: var(--blue-pale);
+      border-left: 4px solid var(--blue-main);
+      padding: 7px 10px;
+      border-radius: 0 12px 12px 0;
+      font-size: 0.85rem;
+      color: var(--blue-dark);
+    }
+
+    .stop-note.warn {
+      background: #fff7e6;
+      border-left-color: #e69500;
+      color: #7c4a00;
+    }
+
+    .inline-link {
+      color: var(--blue-main);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .hotel-card {
+      background: var(--bg-cream);
+      border: 2.5px solid var(--blue-dark);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .hotel-night {
+      display: inline-block;
+      background: var(--blue-main);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hotel-name {
+      font-size: 1.22rem;
+      font-weight: 900;
+      color: var(--blue-dark);
+      margin-bottom: 8px;
+    }
+
+    .hotel-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.92rem;
+    }
+
+    .hotel-list li strong {
+      color: var(--blue-dark);
+    }
+
+    .hotel-link-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      border: 2px solid var(--blue-dark);
+      border-radius: 14px;
+      padding: 6px 14px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 2px 2px 0px var(--blue-main);
+    }
+
+    .food-section {
+      margin-bottom: 22px;
+    }
+
+    .food-market-header {
+      background: var(--blue-dark);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 11px 16px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 3px 3px 0px var(--blue-mid);
+    }
+
+    .food-market-header h3 {
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .food-market-header span {
+      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+
+    .food-item {
+      background: var(--bg-cream);
+      border: 2.5px solid var(--blue-dark);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .food-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .food-name {
+      font-size: 1.02rem;
+      font-weight: 900;
+      color: var(--blue-dark);
+    }
+
+    .food-price {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--blue-main);
+      background: var(--blue-soft);
+      padding: 2px 8px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .food-pick {
+      font-size: 0.86rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .food-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1.5px dashed #cbe4fa;
+      padding-top: 6px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero-card">
+      <div class="hero-badge">✎ 2026/12/31 – 2027/01/03 跨年自駕之旅</div>
+      <h1 class="hero-title">台中四天三夜藍色手繪旅遊手冊</h1>
+      <p class="hero-sub">逢甲夜市＆望高寮跨年 × 海線夕陽＆大慶夜市 × 水產教父＆西區文創 × 一中街＆百年古蹟</p>
+    </header>
+
+    <nav class="nav-tabs" role="tablist">
+      <button class="tab-btn active" data-tab="day1">12/31 跨年夜</button>
+      <button class="tab-btn" data-tab="day2">1/1 海線＋大慶</button>
+      <button class="tab-btn" data-tab="day3">1/2 台中市區</button>
+      <button class="tab-btn" data-tab="day4">1/3 賦歸日</button>
+      <button class="tab-btn" data-tab="nightmarkets">三大夜市必吃</button>
+      <button class="tab-btn" data-tab="hotels">住宿資訊</button>
+    </nav>
+
+    <!-- 12/31 -->
+    <section id="day1" class="tab-panel active">
+      <div class="day-banner">
+        <h2>Day 1｜12/31（週四）飯店 Check-in ➔ 逢甲夜市 ➔ 望高寮夜景跨年</h2>
+        <p>16:30 先至烏日清新溫泉酒店入住修整，17:30 出發逛逢甲夜市 2 小時吃晚餐，接著上望高寮看夜景再回飯店跨年。</p>
+        <div class="day-meta">
+          <span class="meta-pill">🚗 交通方式：開車</span>
+          <span class="meta-pill">🏨 當晚住宿：烏日清新溫泉酒店</span>
+        </div>
+      </div>
+      <div class="memo-box">
+        <strong>📌 12/31 跨年夜行前提醒：</strong>
+        <ul>
+          <li><strong>逢甲夜市天天營業：</strong>週四完全正常營業，跨年夜人潮較多，建議直奔「逢甲福星立體停車場」或「星享道公有停車場」。</li>
+          <li><strong>望高寮觀景平台：</strong>山頂夜間風勢強勁且氣溫低，下車看夜景務必帶<strong>防風保暖外套</strong>；開回飯店僅約 10–15 分鐘。</li>
+        </ul>
+      </div>
+      <div id="list-day1" class="timeline"></div>
+    </section>
+
+    <!-- 1/1 -->
+    <section id="day2" class="tab-panel">
+      <div class="day-banner">
+        <h2>Day 2｜1/1（週五）海線夕陽一日遊 ➔ 逛大慶夜市</h2>
+        <p>麗水單車 ➔ 梧棲海鮮與老街 ➔ 高美濕地賞日落 ➔ 逛大慶夜市吃晚餐後入住余舍行旅。</p>
+        <div class="day-meta">
+          <span class="meta-pill">🚗 交通：開車＋YouBike</span>
+          <span class="meta-pill">🏨 當晚住宿：余舍行旅</span>
+        </div>
+      </div>
+      <div class="memo-box">
+        <strong>🌊 2027/1/1 高美濕地潮汐與天候提醒：</strong>
+        <ul>
+          <li><strong>木棧道封閉時間：</strong>當日 17:44 滿潮，木棧道於 <strong>16:13 提前封閉</strong>（僅開放 08:00–16:13），日落時間為 <strong>17:21</strong>。</li>
+          <li><strong>大慶夜市週五營業：</strong>週五為大慶夜市正常營業日（17:00–24:00），附設免費停車場方便停車。</li>
+          <li><strong>線上查詢：</strong><a class="inline-link" href="https://gaomei.com.tw/gaomei-wetland/tide-hours/" target="_blank" rel="noopener">高美濕地潮汐時間表</a> ｜ <a class="inline-link" href="https://www.youbike.com.tw/region/taichung/" target="_blank" rel="noopener">台中 YouBike 站點查詢</a></li>
+        </ul>
+      </div>
+      <div id="list-day2" class="timeline"></div>
+    </section>
+
+    <!-- 1/2 -->
+    <section id="day3" class="tab-panel">
+      <div class="day-banner">
+        <h2>Day 3｜1/2（週六）水產教父 ➔ 西區文創散步 ➔ 放送局＆湖心亭 ➔ 一中街</h2>
+        <p>10:40 逛水產教父海鮮市場，中午起西區 5 點全程步行，傍晚北上買奶蓋麻糬、逛放送局與湖心亭，晚上逛一中街夜市。</p>
+        <div class="day-meta">
+          <span class="meta-pill">🚗 交通：開車＋步行</span>
+          <span class="meta-pill">🏨 當晚住宿：余舍行旅</span>
+        </div>
+      </div>
+      <div class="memo-box">
+        <strong>📞 1/2 預訂電話、館舍時間與現金提醒：</strong>
+        <ul>
+          <li><strong>黃家胡椒餅預訂：</strong>12:00 一過立即致電 <strong>0953-912-901</strong> 預訂 14:30 取餅（只收現金）。</li>
+          <li><strong>君曜日奶蓋麻糬預訂：</strong>先私訊 IG 或致電 <strong>0934-145-505</strong> 預訂口味（純外帶無內用）。</li>
+          <li><strong>館舍開放時間：</strong><strong>臺中放送局</strong>館舍營業至 <strong>17:00</strong>、<strong>湖心亭</strong>入內開放至 <strong>19:00</strong>，16:30 取完麻糬後建議先衝放送局再逛湖心亭。</li>
+        </ul>
+      </div>
+      <div id="list-day3" class="timeline"></div>
+    </section>
+
+    <!-- 1/3 -->
+    <section id="day4" class="tab-panel">
+      <div class="day-banner">
+        <h2>Day 4｜1/3（週日）10:40 曉翮流域伴手禮 ➔ 11:30 麵初心者胭脂拉麵</h2>
+        <p>10:20 退房出發，10:40 抵達西屯曉翮流域快閃買伴手禮，11:05 出發準時 11:30 抵達北區一中商圈吃拉麵再返程。</p>
+        <div class="day-meta">
+          <span class="meta-pill">🚗 交通方式：開車</span>
+          <span class="meta-pill">🏡 溫暖的家</span>
+        </div>
+      </div>
+      <div class="memo-box">
+        <strong>📌 1/3 精準時間控管與候位提醒：</strong>
+        <ul>
+          <li><strong>快閃採買抓緊 25 分鐘：</strong><strong>10:20</strong> 退房出發、<strong>10:40</strong> 抵達曉翮流域，挑選完最晚 <strong>11:05</strong> 務必上車往北區出發，才能準時 <strong>11:30</strong> 抵達麵初心者胭脂。</li>
+          <li><strong>曉翮流域（西屯門市）：</strong>週日 <strong>10:00 營業</strong>（電話 <strong>04-2315-8097</strong>），可先看好官網口味節省現場挑選時間。</li>
+          <li><strong>麵初心者胭脂：</strong>不接受訂位、採現場登記候位（支援刷卡與行動支付），11:30 抵達剛好搶中午第一輪入座。</li>
+        </ul>
+      </div>
+      <div id="list-day4" class="timeline"></div>
+    </section>
+
+    <!-- 三大夜市網友激推必吃 -->
+    <section id="nightmarkets" class="tab-panel">
+      <div class="day-banner">
+        <h2>🍢 三大夜市「網友高人氣・經典必吃」清單</h2>
+        <p>彙整網路討論度最高、觀光客與在地人最常排隊的人氣名攤，包含大腸包小腸、碳烤雞排、肉夾饃、炒糯米腸與經典飲品甜點！</p>
+        <div class="day-meta">
+          <span class="meta-pill">🔥 精選：網路高聲量人氣排隊美食</span>
+          <span class="meta-pill">💵 提醒：夜市攤位多只收現金</span>
+        </div>
+      </div>
+
+      <!-- 12/31 逢甲夜市 -->
+      <div class="food-section">
+        <div class="food-market-header">
+          <h3>12/31（週四）逢甲夜市｜經典排隊名攤</h3>
+          <span>西屯區逢甲路・文華路・福星路</span>
+        </div>
+        <div class="food-grid">
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">官芝霖大腸包小腸</span>
+                <span class="food-price">約 $65</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>原味、蒜味或黑胡椒口味。炭烤糯米腸夾多汁香腸，搭配酸菜、菜脯與小黃瓜，逢甲最具代表性的排隊名店。</p>
+            </div>
+            <div class="food-meta">📍 西屯區逢甲路 22 號 ｜ 12:00–00:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">明倫蛋餅（福星店）</span>
+                <span class="food-price">約 $50</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>獨門甜辣醬。現煎麵糊餅皮軟 Q 帶可麗餅香氣，加上滿滿蔥花與新鮮蛋液，鹹甜順口。</p>
+            </div>
+            <div class="food-meta">📍 西屯區福星路 546 號 ｜ 16:00–24:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">激旨燒鳥 Gekiuma</span>
+                <span class="food-price">$40 起／串</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>豬肉包麻糬、牛肉包水蓮、豬肉包蘋果。串燒種類超豐富，刷上日式特製醬汁現烤，香氣十足。</p>
+            </div>
+            <div class="food-meta">📍 西屯區文華路 150 巷 18 號 ｜ 17:00–00:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">一心素食臭豆腐</span>
+                <span class="food-price">約 $60–75</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>香酥臭豆腐（可搭配麵線）。外皮炸得金黃酥脆、內裡多汁，配上爽脆台式泡菜是在地人最愛。</p>
+            </div>
+            <div class="food-meta">📍 西屯區福星路 461 巷 2 號 ｜ 16:00–23:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">炳叔烤玉米（逢甲總店）</span>
+                <span class="food-price">秤重計價</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>招牌沙茶或辣味烤珍珠玉米。可自選玉米軟硬度（軟、適中、硬），反覆刷上獨門醬汁炭烤超入味。</p>
+            </div>
+            <div class="food-meta">📍 西屯區福星路 332 號 ｜ 15:00–00:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">金享（金桑）綠豆牛乳冰沙</span>
+                <span class="food-price">約 $55–65</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>招牌綠豆牛乳冰沙。就在官芝霖對面，綿密綠豆沙融合濃醇鮮奶，吃完重口味小吃來一杯最解膩。</p>
+            </div>
+            <div class="food-meta">📍 西屯區逢甲路 19 巷 1 號 ｜ 12:00–22:30</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1/1 大慶夜市 -->
+      <div class="food-section">
+        <div class="food-market-header">
+          <h3>1/1（週五）大慶夜市｜爆紅排隊人氣王</h3>
+          <span>南區建國南路一段 208 號</span>
+        </div>
+        <div class="food-grid">
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">楊記老潼關肉夾饃</span>
+                <span class="food-price">約 $75–95</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>3 號肉夾饃（包肉＋加蛋）、加自製辣椒。大慶夜市網路聲量最高第一名！千層酥脆餅皮夾入滿滿滷肉與青椒香菜，建議一進夜市先排。</p>
+            </div>
+            <div class="food-meta">📍 大慶夜市內 ｜ 週三五六日 17:00–24:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">胖琨香腸炒糯米腸</span>
+                <span class="food-price">約 $100–130</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>無敵三合一（香腸＋花生糯米腸＋鐵板炒肉）。大火鐵板爆炒九層塔、洋蔥與蒜末，鍋氣與醬香十足。</p>
+            </div>
+            <div class="food-meta">📍 大慶夜市內 ｜ 週三五六日 17:00–24:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">海之星蚵仔飽＆蝦仁飽</span>
+                <span class="food-price">約 $70–85</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>東石鮮蚵飽、大尾鮮蝦飽。現包入整顆雞蛋、蔬菜與海鮮半煎炸至金黃酥脆，記得擠入甜辣醬一起吃。</p>
+            </div>
+            <div class="food-meta">📍 大慶夜市內 ｜ 週三五六日 17:00–24:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">印度阿三甩餅</span>
+                <span class="food-price">約 $60–80</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>特別綜合甩餅（咖哩／雞肉／鮪魚）＋印度奶茶。現場手工甩餅皮薄脆帶 Q 勁，甜鹹口味都超多人排隊。</p>
+            </div>
+            <div class="food-meta">📍 大慶夜市內 ｜ 週三五六日 17:00–24:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">硬翰拔絲米血</span>
+                <span class="food-price">約 $60–80</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>綜合拔絲（拔絲米血＋薯條＋地瓜球）。把軟糯米血裹上脆糖衣再撒花生粉，外酥內軟甜而不膩。</p>
+            </div>
+            <div class="food-meta">📍 大慶夜市內 ｜ 週三五六日 17:00–24:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">喜道手沖泰奶／星星冰粉</span>
+                <span class="food-price">約 $50–70</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>雙色泰奶（手標茶葉現沖茶味濃郁），或口感滑嫩像愛玉的古溜星星冰粉，配重口味小吃剛剛好。</p>
+            </div>
+            <div class="food-meta">📍 大慶夜市內 ｜ 週三五六日 17:00–24:00</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1/2 一中街夜市 -->
+      <div class="food-section">
+        <div class="food-market-header">
+          <h3>1/2（週六）一中街夜市｜雞排之都＆老字號名店</h3>
+          <span>北區一中街・尊賢街・育才街</span>
+        </div>
+        <div class="food-grid">
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">一中 8 兩碳烤雞排</span>
+                <span class="food-price">約 $100</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>碳烤雞排。位在水利大樓前，雞排先炸後上烤網刷獨門醬汁，表面帶迷人焦香、肉厚多汁。</p>
+            </div>
+            <div class="food-meta">📍 北區尊賢街 9 號（水利大樓前） ｜ 11:30–23:30</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">天使雞排（一中店）</span>
+                <span class="food-price">約 $100</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>椒鹽或麻辣脆皮雞排。一中街超人氣排隊指標，厚切雞胸肉鎖住滿滿肉汁，外皮金黃酥脆。</p>
+            </div>
+            <div class="food-meta">📍 北區一中街 60 號 ｜ 11:00–23:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">豆乾爸爸 蒜香豆乾</span>
+                <span class="food-price">約 $50–80</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>招牌蒜香豆乾、蒜香米血。滷得十分入味再拌入滿滿生蒜蓉與辣椒，鹹香涮嘴。</p>
+            </div>
+            <div class="food-meta">📍 北區尊賢街 20 號 ｜ 14:00–22:30</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">21 臭豆腐 ／ 一口臭豆腐</span>
+                <span class="food-price">約 $55–65</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>老字號中空酥脆臭豆腐（21 號）或方便邊走邊吃的小方塊臭豆腐（20 號），搭配酸甜泡菜與蒜泥超對味。</p>
+            </div>
+            <div class="food-meta">📍 北區一中街 20–21 號 ｜ 13:00–22:00</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">一中豐仁冰</span>
+                <span class="food-price">約 $45–55</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>招牌豐仁冰。開業數十年的台中限定冰品，酸梅冰沙搭配大紅豆與一球香濃牛奶冰淇淋，酸甜解膩。</p>
+            </div>
+            <div class="food-meta">📍 北區育才街 3 巷 4-6 號 ｜ 10:00–22:30</div>
+          </div>
+
+          <div class="food-item">
+            <div>
+              <div class="food-item-top">
+                <span class="food-name">多多茶坊 ／ 北藤貴白糖粿</span>
+                <span class="food-price">約 $30–50</span>
+              </div>
+              <p class="food-pick"><strong>必點：</strong>多多茶坊隱藏版特調「核廢料」，或現炸外酥內 Q 的花生／芝麻白糖粿，最適合當逛街收尾。</p>
+            </div>
+            <div class="food-meta">📍 尊賢街 38 號 ／ 育才北路 37 號</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 住宿資訊 -->
+    <section id="hotels" class="tab-panel">
+      <div class="hotel-card">
+        <span class="hotel-night">12/31（週四）入住 1 晚</span>
+        <h2 class="hotel-name">烏日清新溫泉酒店 Freshfields Resort & Conference</h2>
+        <ul class="hotel-list">
+          <li><strong>📍 飯店地址：</strong>台中市烏日區溫泉路 2 號</li>
+          <li><strong>📞 聯絡電話：</strong>04-2382-9888</li>
+          <li><strong>✨ 住宿特色：</strong>坐擁大度山高點視野，可俯瞰台中市區百萬夜景，房內與露天區皆可享受天然美人湯溫泉。</li>
+          <li><strong>🅿️ 停車資訊：</strong>提供住客免費停車場。</li>
+        </ul>
+        <a class="hotel-link-btn" href="https://www.freshfields.com.tw/" target="_blank" rel="noopener">前往飯店官網 ↗</a>
+      </div>
+
+      <div class="hotel-card">
+        <span class="hotel-night">1/1（週五）、1/2（週六）連住 2 晚</span>
+        <h2 class="hotel-name">余舍行旅 Royal Roi Hotel</h2>
+        <ul class="hotel-list">
+          <li><strong>📍 飯店地址：</strong>台中市西屯區環中路二段 1129 號</li>
+          <li><strong>📞 聯絡電話：</strong>04-2706-1129</li>
+          <li><strong>🕒 入住／退房：</strong>入住時間 15:00 後 ｜ 退房時間 11:00 前</li>
+          <li><strong>✨ 住宿特色：</strong>緊鄰國道一號交流道與逢甲商圈，外觀為特色綠色植栽建築，往返海線與台中市區皆十分順路。</li>
+          <li><strong>🅿️ 停車資訊：</strong>提供住客免費停車場，周邊亦有 YouBike 站點。</li>
+        </ul>
+        <a class="hotel-link-btn" href="https://www.royalroihotel.com.tw/" target="_blank" rel="noopener">前往飯店官網 ↗</a>
+      </div>
+    </section>
+
+    <footer>
+      台中 12/31–1/3 數位旅遊手冊 ｜ 支援手機離線開啟瀏覽
+    </footer>
+  </div>
+
+  <script>
+    const tripData = {
+      day1: [
+        {
+          time: "16:30 – 17:30",
+          mode: "🏨 辦理入住＆修整",
+          stay: "約 1 小時",
+          title: "烏日清新溫泉酒店 Check-in ＆ 房內休息（烏日區溫泉路 2 號）",
+          desc: "16:30 抵達飯店辦理入住，先放好行李、在房間稍作修整換裝，17:30 準時出發前往逢甲夜市。",
+          note: "飯店提供免費停車場；上下山建議走永春南路接中台路，避免走成功西路（成功嶺）小路。",
+          warn: false
+        },
+        {
+          time: "17:30 – 18:00",
+          mode: "🚗 開車前往夜市",
+          stay: "車程約 25–30 分",
+          title: "烏日清新溫泉酒店 ➔ 逢甲夜市周邊停車場",
+          desc: "下山接五權西路或環中路往北直行至西屯區逢甲商圈（路程約 13 公里）。",
+          note: "停車建議：「逢甲福星立體停車場」或「星享道公有停車場」。",
+          warn: false
+        },
+        {
+          time: "18:00 – 20:00",
+          mode: "🍢 逛夜市吃晚餐",
+          stay: "約 2 小時",
+          title: "逢甲夜市（晚餐＆人氣美食巡禮）",
+          desc: "週四正常營業，推薦官芝霖大腸包小腸、明倫蛋餅、激旨燒鳥、一心素食臭豆腐、金享綠豆牛乳冰沙（完整清單見「三大夜市必吃」分頁）。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "20:00 – 20:30",
+          mode: "🚗 開車上山",
+          stay: "車程約 25–30 分",
+          title: "逢甲夜市 ➔ 望高寮夜景公園",
+          desc: "沿台灣大道轉遊園南路／中台路往南屯大肚山方向上山（路程約 11 公里），上山路段請留意速限與測速照相。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "20:30 – 21:25",
+          mode: "🌃 百萬夜景散步",
+          stay: "約 55 分",
+          title: "望高寮觀景平台（南屯區中台路 601 號）",
+          desc: "台中最經典的 180 度無死角夜景勝地，可同時遠眺台中市區燈火與台中港海線方向。",
+          note: "山頂夜間風大氣溫低，下車賞景務必穿上防風保暖外套。",
+          warn: false
+        },
+        {
+          time: "21:25 – 21:40",
+          mode: "🚗 開車回飯店",
+          stay: "車程約 10–15 分",
+          title: "望高寮 ➔ 返回烏日清新溫泉酒店泡湯跨年",
+          desc: "順著中台路轉溫泉路下山即達飯店（僅約 4.5 公里），回房享受天然美人湯溫泉與大度山視野迎接 2027 新年！",
+          note: "隔天 1/1 早上 10:00 準時退房出發海線行程。",
+          warn: false
+        }
+      ],
+      day2: [
+        {
+          time: "10:00 – 10:30",
+          mode: "🚗 開車出發",
+          stay: "車程約 30 分",
+          title: "烏日清新溫泉酒店 ➔ 麗水漁港",
+          desc: "退房後走大肚藍色公路接台 1 線往龍井方向（約 15.5 公里），沿途欣賞大肚山風景。",
+          note: "停車建議：停在麗水漁港（水裡港福順宮前廣場或周邊白線）。",
+          warn: false
+        },
+        {
+          time: "10:30 – 11:45",
+          mode: "🚲 騎 YouBike 往返",
+          stay: "約 1 小時 15 分",
+          title: "麗水漁港 ⇄ 彩虹廊道（龍井堤防自行車道）",
+          desc: "在「YouBike 2.0 麗水籃球場站」借車，沿堤防往東騎至彩虹廊道拍照（單趟約 3.4 公里、15–20 分鐘），原路折返還車並拍希臘風藍白驛站。",
+          note: "現場無私人租車行，請務必於麗水漁港站借還車；堤防風大無遮蔭注意防風防曬。",
+          warn: false
+        },
+        {
+          time: "11:45 – 12:05",
+          mode: "🚗 開車往北",
+          stay: "車程約 20 分",
+          title: "麗水漁港 ➔ 台中梧棲觀光漁港",
+          desc: "還完 YouBike 取車後，沿台 61 線（西濱）或台 17 線一路往北直達梧棲觀光漁港。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "12:05 – 13:30",
+          mode: "🦐 午餐採買",
+          stay: "約 1 小時 25 分",
+          title: "台中梧棲觀光漁港（海鮮午餐）",
+          desc: "地址：清水區北堤路 30 號。於魚貨直銷中心吃海鮮午餐、買魚鬆或炸物小吃。",
+          note: "元旦連假首日午餐人潮較多，12 點出頭抵達剛好入座。",
+          warn: false
+        },
+        {
+          time: "13:30 – 13:45",
+          mode: "🚗 開車進市區",
+          stay: "車程約 15 分",
+          title: "梧棲觀光漁港 ➔ 梧棲文化出張所",
+          desc: "往梧棲市區方向移動，準備散步逛日式古蹟與老街。",
+          note: "停車建議：可停「學友書局旁」或「朝元宮後停車場」。",
+          warn: false
+        },
+        {
+          time: "13:45 – 15:00",
+          mode: "🏯 步行散步",
+          stay: "約 1 小時 15 分",
+          title: "梧棲文化出張所與老街",
+          desc: "地址：梧棲區梧棲路 142 號（週五正常開放 09:30–17:30）。逛昭和風日式建築群、逛老街並採買林異香齋鹹蛋糕。",
+          note: "時間控管：為了趕上高美濕地木棧道封閉前入場，最晚 15:00 務必上車出發！",
+          warn: true
+        },
+        {
+          time: "15:00 – 15:20",
+          mode: "🚗 開車往北",
+          stay: "車程約 20 分",
+          title: "梧棲老街 ➔ 高美濕地（木棧道）",
+          desc: "沿台 17 線或西濱往北直達高美濕地停車場（紅線嚴格取締，請停入收費停車場）。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "15:20 – 16:13",
+          mode: "🦀 搶先登棧道",
+          stay: "約 50 分",
+          title: "高美濕地（木棧道潮間帶散步）",
+          desc: "地址：清水區美堤街。趁漲潮封閉前走上木棧道看招潮蟹、彈塗魚與水面天空倒影。",
+          note: "重要管制：2027/1/1 木棧道於 16:13 因漲潮準時封閉清場，最晚 15:30 前一定要踏上木棧道！",
+          warn: true
+        },
+        {
+          time: "16:13 – 17:30",
+          mode: "🌅 堤岸賞夕陽",
+          stay: "約 1 小時 15 分",
+          title: "高美濕地景觀橋 ➔ 風車大道／海角明珠（賞 17:21 日落）",
+          desc: "16:13 離開木棧道後，轉往旁邊的景觀橋、環港北路風車大道與海角明珠（車程僅 3–5 分鐘），把巨型風車與 17:21 夕陽一同拍進畫面。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "17:30 – 18:15",
+          mode: "🚗 開車南下市區",
+          stay: "車程約 40–45 分",
+          title: "高美濕地 ➔ 大慶夜市（南區）",
+          desc: "沿台 61 線接國道三號／台 74 線快速道路直接南下南區建國南路一段，動線順暢。",
+          note: "停車建議：夜市附設免費停車場（約 161 格）及鄰近公有大慶平面停車場。",
+          warn: false
+        },
+        {
+          time: "18:15 – 20:15",
+          mode: "🍢 逛夜市吃晚餐",
+          stay: "約 2 小時",
+          title: "大慶夜市（南區建國南路一段 208 號）",
+          desc: "週五正常營業（17:00–24:00），推薦楊記老潼關肉夾饃、胖琨香腸炒糯米腸、海之星蚵仔飽、印度阿三甩餅、硬翰拔絲米血（完整清單見「三大夜市必吃」分頁）。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "20:15 – 20:45",
+          mode: "🚗 開車前往飯店",
+          stay: "車程約 25–30 分",
+          title: "大慶夜市 ➔ 余舍行旅辦理 Check-in",
+          desc: "地址：西屯區環中路二段 1129 號（走台 74 線或環中路往北直達）。停妥免費停車場並辦理入住休息。",
+          note: "當晚住宿：余舍行旅 Royal Roi Hotel（連住 2 晚）",
+          warn: false
+        }
+      ],
+      day3: [
+        {
+          time: "10:20 – 10:40",
+          mode: "🚗 開車出發",
+          stay: "車程約 15–20 分",
+          title: "余舍行旅 ➔ 水產教父海鮮市場",
+          desc: "早上 10:20 從飯店出發（續住不需退房），沿環中路往南開至南屯區龍富路四段，預計 10:40 抵達。",
+          note: "停車建議：門市正前方及龍富 15 路設有專屬停車場，早到非常好停。",
+          warn: false
+        },
+        {
+          time: "10:40 – 11:30",
+          mode: "🦞 逛海鮮市場＆熟食",
+          stay: "約 50 分",
+          title: "水產教父海鮮市場（南屯區龍富路四段 189–199 號）",
+          desc: "營業時間 09:30–21:00。早上貨色最齊全，可逛巨大帝王蟹／龍蝦活體水族箱、挑限量進口水果；11:00 門口現烤／現炸熟食攤與二樓生魚片壽司開攤可小點開胃。",
+          note: "小提醒：中午還要接著吃江家餛飩與西區小吃，建議現場吃熟食或採買常溫品為主，11:30 準時上車前往西區。",
+          warn: false
+        },
+        {
+          time: "11:30 – 11:55",
+          mode: "🚗 開車往西區",
+          stay: "車程約 20–25 分",
+          title: "水產教父 ➔ 西區向上市場周邊停車場",
+          desc: "沿向上路往東直行進西區（路程約 6.5 公里），一次停妥車即可步行走完中午與下午 5 個點。",
+          note: "停車建議：「草悟道地下停車場」或「向上停車場」。",
+          warn: false
+        },
+        {
+          time: "11:55 – 12:55",
+          mode: "🍜 午餐（只收現金）",
+          stay: "約 1 小時",
+          title: "江家餛飩（西區華美街 204 號）",
+          desc: "營業時間：11:40–13:50（週六僅營業中午）。搶在正午尖峰前吃招牌鮮蝦餛飩意麵。",
+          note: "必做任務：12:00 一過立刻打電話 0953-912-901 預訂「黃家胡椒餅」（14:30 取餅）！只收現金。",
+          warn: true
+        },
+        {
+          time: "12:55 – 13:15",
+          mode: "🚶 步行 3 分鐘",
+          stay: "約 20 分",
+          title: "小鵲幸 車輪餅 - 台中美村店（美村路一段 222 號）",
+          desc: "週六正常營業（12:00–19:00），買顆現烤爆餡車輪餅當散步點心。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "13:15 – 14:30",
+          mode: "🚶 步行 2 分鐘",
+          stay: "約 1 小時 15 分",
+          title: "綠光計畫范特喜文創聚落（中興一巷 2-26 號）",
+          desc: "過馬路轉進中興一巷，此時大部分小店皆已開門，在紅磚老屋與露台悠閒逛獨立香氛、銀飾與服飾。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "14:30 – 14:45",
+          mode: "🚶 步行 3 分鐘",
+          stay: "約 15 分",
+          title: "黃家胡椒餅（向上路一段 142-1 號）",
+          desc: "下午 14:00 才開始營業，現場買幾乎都會被預訂光。憑 12:00 電話預訂（0953-912-901）直接取熱騰騰的起司或原味胡椒餅。",
+          note: "付款提醒：只收現金。",
+          warn: true
+        },
+        {
+          time: "14:45 – 16:00",
+          mode: "🚶 步行 6–8 分鐘",
+          stay: "約 1 小時 15 分",
+          title: "審計新村（民生路 368 巷）",
+          desc: "拿著剛出爐的胡椒餅邊逛暮暮市集與文創小店。若連假午後人潮過於擁擠，可快速逛一圈即回停車場取車北上。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "16:00 – 16:25",
+          mode: "🚗 跨區開車",
+          stay: "車程約 20–25 分",
+          title: "西區停車場取車 ➔ 北區一中街商圈",
+          desc: "開車移動至北區三民路三段周邊，建議先停在「中友百貨停車場」或「一中街立體停車場」，後續景點彼此僅約 800 公尺內。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "16:25 – 16:45",
+          mode: "🍡 外帶伴手禮",
+          stay: "約 20 分",
+          title: "君曜日奶蓋麻糬（北區三民路三段 88 號）",
+          desc: "週六 13:00 營業，純外帶無內用。憑事先電話（0934-145-505）或 IG 預訂快速取貨。",
+          note: "為了趕上臺中放送局 17:00 閉館前拍照，取完麻糬建議立即前往電台街！",
+          warn: true
+        },
+        {
+          time: "16:45 – 17:30",
+          mode: "🏛️ 昭和歷史建築",
+          stay: "約 45 分",
+          title: "臺中放送局（北區電台街 1 號）",
+          desc: "距離三民路三段僅約 800 公尺（開車 3 分鐘或步行 10 分鐘，門口有停車空間）。1935 年興建的歐風／現代過渡式樣白色洋樓，94 扇特色窗戶與日式庭園非常好拍，免費參觀。",
+          note: "室內館舍開放至 17:00（室外庭園仍可散步拍照），建議先拍建築外觀與庭園光影。",
+          warn: false
+        },
+        {
+          time: "17:30 – 18:15",
+          mode: "🏮 百年古蹟湖景",
+          stay: "約 45 分",
+          title: "台中公園湖心亭（北區公園路 37-1 號／雙十路一段）",
+          desc: "從臺中放送局往南移動僅約 700 公尺（開車 3 分鐘或步行 9 分鐘）。1908 年興建的雙併式紅瓦白牆水上涼亭，黃昏亮燈後倒映在日月湖面極具詩意，免費入園。",
+          note: "湖心亭入內參觀開放至 19:00（戶外公園全天開放），逛完直接步行 5 分鐘就能接一中街夜市！",
+          warn: false
+        },
+        {
+          time: "18:15 – 20:15",
+          mode: "🍢 步行逛夜市吃晚餐",
+          stay: "約 2 小時",
+          title: "逛一中街夜市（晚餐＆人氣小吃巡禮）",
+          desc: "從台中公園步行至一中街商圈，推薦一中 8 兩碳烤雞排、天使雞排、豆乾爸爸蒜香豆乾、21 臭豆腐、一中豐仁冰（詳見「三大夜市必吃」分頁）。",
+          note: "逛完夜市後取車返回西屯區「余舍行旅」（車程約 20–25 分鐘）。",
+          warn: false
+        }
+      ],
+      day4: [
+        {
+          time: "10:20",
+          mode: "🏨 飯店退房",
+          stay: "準時出發",
+          title: "余舍行旅辦理退房",
+          desc: "整理行李並於 10:20 準時辦理退房上車出發（最晚退房時間為 11:00）。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "10:20 – 10:40",
+          mode: "🚗 開車前往",
+          stay: "車程約 15–20 分",
+          title: "余舍行旅 ➔ 曉翮流域（河南路門市）",
+          desc: "沿環中路接西屯／河南路方向前往西屯區河南路二段，預計 10:40 抵達門市。",
+          note: "",
+          warn: false
+        },
+        {
+          time: "10:40 – 11:05",
+          mode: "🎁 快閃伴手禮採買",
+          stay: "約 25 分",
+          title: "曉翮流域 滿餡蛋捲・厚餡夾心專賣店（西屯區河南路二段 91-2 號）",
+          desc: "營業時間：10:00–18:00（電話：04-2315-8097）。門市提供試吃，主打 1 公分厚餡夾心餅乾（草莓甜心、海鹽 OREO、開心果等）與多口味滿餡蛋捲。",
+          note: "時間控管：採買抓 25 分鐘，最晚 11:05 務必上車前往北區一中商圈！",
+          warn: true
+        },
+        {
+          time: "11:05 – 11:30",
+          mode: "🚗 開車前往午餐",
+          stay: "車程約 25 分",
+          title: "曉翮流域 ➔ 麵初心者胭脂（一中商圈）",
+          desc: "往北區三民路三段移動（路程約 7.5 公里），可停「中友百貨停車場」或「一中街立體停車場」。",
+          note: "準時 11:30 抵達現場登記候位，搶中午第一輪入座！",
+          warn: false
+        },
+        {
+          time: "11:30 – 13:00",
+          mode: "🍜 螃蟹龍蝦拉麵午餐",
+          stay: "約 1.5 小時",
+          title: "麵初心者胭脂（北區三民路三段 75 號 1 樓 L 室）",
+          desc: "主打濃郁鮮甜的龍蝦湯頭與螃蟹湯頭拉麵，叉燒與麵條口感層次豐富（支援刷卡與行動支付）。",
+          note: "吃飽後即可就近接中清路／國道一號大雅交流道北上返程，結束愉快的台中四天三夜跨年之旅！",
+          warn: false
+        }
+      ]
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderDay(dayKey) {
+      const container = document.getElementById("list-" + dayKey);
+      if (!container) return;
+      const items = tripData[dayKey] || [];
+      container.innerHTML = items.map(item => `
+        <article class="stop-card">
+          <div class="stop-top">
+            <span class="time-badge">${escapeHtml(item.time)}</span>
+            <div class="tag-group">
+              ${item.mode ? `<span class="mode-tag">${escapeHtml(item.mode)}</span>` : ""}
+              ${item.stay ? `<span class="stay-tag">停留：${escapeHtml(item.stay)}</span>` : ""}
+            </div>
+          </div>
+          <h3 class="stop-title">${escapeHtml(item.title)}</h3>
+          <p class="stop-desc">${escapeHtml(item.desc)}</p>
+          ${item.note ? `<div class="stop-note ${item.warn ? "warn" : ""}">${escapeHtml(item.note)}</div>` : ""}
+        </article>
+      `).join("");
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    ["day1", "day2", "day3", "day4"].forEach(renderDay);
+  </script>
+</body>
+</html>
